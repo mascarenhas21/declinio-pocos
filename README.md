@@ -3,7 +3,7 @@
 App em Streamlit que recebe o histórico de produção de um poço (CSV), ajusta a curva de declínio hiperbólica de Arps e responde duas perguntas: **vale a pena continuar operando o poço?** e **até quando?**
  
 **Autores:** Thiago Mascarenhas e Luana Solano, alunos de Engenharia de Petróleo da UFRJ
-**App online:** `COLE_AQUI_O_LINK_DO_STREAMLIT`
+**App online:** `[COLE_AQUI_O_LINK_DO_STREAMLIT](https://declinio-pocos-9d4dz5ehujvj9y8nm6roq4.streamlit.app/)`
  
 ---
  
